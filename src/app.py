@@ -1,6 +1,6 @@
 """Simple test application."""
 
-CALENDAR_COLOUR = "white"
+CALENDAR_COLOUR = "blue"
 PROJECT_NAME = "Test Project"
 
 
