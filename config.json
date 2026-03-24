@@ -1,0 +1,7 @@
+{
+  "project_name": "Test Project",
+  "client": "Test Client Ltd",
+  "calendar_colour": "white",
+  "status": "active",
+  "team": ["Ibrahim", "Emad", "Bilal"]
+}
