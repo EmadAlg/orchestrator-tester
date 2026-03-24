@@ -1,7 +1,7 @@
 """Simple test application."""
 
 CALENDAR_COLOUR = "white"
-PROJECT_NAME = "Test Project"
+PROJECT_NAME = "361 Demo Project"
 
 
 def get_status():
